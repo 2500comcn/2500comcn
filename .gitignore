@@ -1,0 +1,13 @@
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+
+# 备份文件（本站只发布单一主文件，历史副本不入库）
+index - 副本*.html
+index-*.html
+【*】*.html
+人1.html
+人2*.html
+教程.html
