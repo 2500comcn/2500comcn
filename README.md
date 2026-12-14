@@ -6,7 +6,7 @@
 
 - 当前版本：**v2.6.3**
 - 站点：[2500.com.cn](https://2500.com.cn)
-- 主仓：[github.com/2500ai](https://github.com/2500ai)
+- 仓库：[github.com/2500comcn/2500comcn](https://github.com/2500comcn/2500comcn)
 
 ---
 
