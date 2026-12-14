@@ -14,3 +14,6 @@ index-*.html
 
 # 临时备份
 README-2*.md
+
+# 验收截图
+*.png
